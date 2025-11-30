@@ -1,6 +1,6 @@
 # Load Balancing Demo with Python
 
-A high-performance load balancer implementation in Python using Flask and Waitress, featuring weighted round-robin load balancing, health checks, and a real-time dashboard.
+A high-performance load balancer implementation in Python using Flask (cause it breaks and its fun to scale it) and Waitress, featuring weighted round-robin load balancing, health checks, and a real-time dashboard.
 
 ## Key Features
 
